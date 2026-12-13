@@ -4,7 +4,7 @@ import { Layers, Smartphone, Terminal, type LucideIcon } from "lucide-react";
 export const NAME = "Harshitha Tangallapelli";
 export const FIRST = "Harshitha";
 export const LAST = "Tangallapelli";
-export const PHOTO = ""; // e.g. a hosted image URL; leave empty to show the monogram artwork
+export const PHOTO = "/profile.webp"; // Profile photo stored in public/profile.webp
 export const EMAIL = "26EG105B61@anurag.edu.in";
 export const LINKEDIN = "https://www.linkedin.com/in/your-profile";
 export const GITHUB = "https://github.com/your-username";
